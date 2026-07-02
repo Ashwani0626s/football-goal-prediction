@@ -1,6 +1,16 @@
-# Offside: Football Player Goal Prediction Pipeline
+# Offside Goal Predictor ⚽
 
-An end-to-end, grandmaster-level machine learning pipeline built for the **Offside Football Analytics Datathon** hosted by IEEE Computer Society MUJ. 
+A collaborative football analytics project for predicting player goal-scoring probability using machine learning.
+
+## Team Project
+
+This project was developed during the **Offside Football Analytics Datathon** hosted by IEEE Computer Society MUJ.
+
+This repository is my copy of the collaborative project that I contributed to.
+
+### Team Members
+- Rishabh Rana
+- Ashwani Kumar
 
 The task is to predict the probability that a player will score at least one goal in a given match (`scored_flag`), optimizing for the **Average Precision (AP)** metric.
 
